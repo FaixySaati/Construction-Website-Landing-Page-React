@@ -1,0 +1,14 @@
+@import "tailwindcss";
+@layer base{
+    section{
+        @apply px-[80px] py-[100px] w-full flex justify-center
+    }
+}
+html,body{
+    scroll-behavior: smooth;
+}
+@layer utilities{
+    .Icon{
+     @apply hover:bg-[#FF6600] rounded-full 
+    }
+}
