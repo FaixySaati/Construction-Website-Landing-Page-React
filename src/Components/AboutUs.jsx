@@ -8,7 +8,7 @@ export default function AboutUs(){
           {/* <div className="w-[100%]">
           <AboutImage img="/2ndpage.webp"/>
           </div> */}
-          <div className="">
+          <div className=""> 
           <AboutContent 
           Tag="h2"
           BadgeText="About us"
